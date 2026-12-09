@@ -39,6 +39,7 @@
 ### Models
 - [3dmodelhaven.com](https://3dmodelhaven.com) - 100% Free 3D Models, for Everyone.
 - [kenney.nl](https://www.kenney.nl) - Free game assets, no strings attached.
+- [mint.gg/free-3d-models](https://mint.gg/free-3d-models) - 8,500+ free CC0 downloadable GLB 3D models ready for Three.js, plus an AI 3D model generator.
 - [mixamo.com](https://www.mixamo.com) -  3D characters, skeletal rigs, and animations, ready for use from Adobe.
 - [poly.google.com](https://poly.google.com) - Easily share and access 3D models.
 - [sketchfab.com](https://sketchfab.com/tags/free) - Free models on SketchFab.
